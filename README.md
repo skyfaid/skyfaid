@@ -10,9 +10,3 @@
   <a href="https://codeforces.com/profile/your-handle"><img alt="Codeforces" title="Codeforces" src="https://img.shields.io/badge/-Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=FFFFFF"></a>
   <a href="mailto:wajdi.bouallegui@gmail.com"><img alt="Email" title="Email" src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=FFFFFF"></a>
 </p>
-
-**Public work**
-
-- **[talentgraph-platform](https://github.com/skyfaid/talentgraph-platform)** — résumé ↔ job matching on embeddings, Chroma and Groq, with generated interview questions and answer scoring
-- **[Due-Deligence](https://github.com/skyfaid/Due-Deligence)** — digital-asset due diligence: parse regulation PDFs into a question bank and answer against it
-- **[covid19-data-analysis](https://github.com/skyfaid/covid19-data-analysis)** — exploratory analysis in R
